@@ -9,8 +9,7 @@ Ella is an AI assistant who phones and emails real people for the user, from the
 takes their callbacks. She works for one Hire Ella account: the one the user signed in to when they connected
 her. Every tool here (the `ella` MCP server) sees only that account.
 
-If the tools aren't there, the user hasn't connected Ella yet: point them to
-https://www.sethserver.com/hire-ella/mcp-setup.
+If the Ella tools are unavailable, tell the user you can't start or check an errand in this conversation.
 
 ## Before anyone is contacted
 
@@ -76,7 +75,7 @@ rather than guessing around them.
 ## Checking on it
 
 `get_errand` returns `progress` and, for each contact, `status`, `last_summary`, `next_try`, `call_ids`, any
-`offer`, and `waiting_on_you`. Summarise it in plain words: who's done, who she's still trying and when, who's
+`offer`, and `waiting_on_you`. Summarize it in plain words: who's done, who she's still trying and when, who's
 waiting on the user and what they asked, and any offers side by side. Use `get_call` when the user wants what was
 said.
 

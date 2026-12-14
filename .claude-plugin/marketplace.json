@@ -9,7 +9,7 @@
       "name": "ella-by-sethserver",
       "source": "./plugins/ella",
       "description": "Ella calls and emails businesses for you, takes callbacks, and reports back in Claude. At the start of calls she tells the other person she is an AI assistant and that they are on a recorded line. Needs a Hire Ella account.",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "category": "productivity",
       "homepage": "https://www.sethserver.com/hire-ella/mcp-setup"
     }
