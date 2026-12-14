@@ -8,6 +8,12 @@ Hire Ella's Claude plugin: Ella, an AI assistant who phones and emails businesse
 - `skills/ella/` teaches Claude how to hand Ella errands: read the plan back before anyone is contacted, keep
   the businesses-or-individuals choice yours, and preview a decision before it's applied.
 
+## Call recording notice
+
+At the start of outbound calls and when answering inbound calls, Ella tells the other person that she is an AI
+assistant and that they are on a recorded line. Hire Ella records and transcribes these calls so the account holder
+can review what was said.
+
 ## Install
 
 In Claude Code, from the folder you unzipped
